@@ -1,5 +1,7 @@
 # COVID-19 Trend Analysis & 7-Day Forecasting
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/omkaar-sandhibigraha/covid19-analysis/blob/main/covid19_trends_and_prophet_forecast.ipynb)
+
 Interactive global and India COVID-19 trend analysis using **Plotly** and 7-day-ahead time-series forecasting using **Facebook Prophet**.
 
 ## Key Results
@@ -13,6 +15,7 @@ Interactive global and India COVID-19 trend analysis using **Plotly** and 7-day-
 3. **Forecasting:** 7-day-ahead projections with 95% uncertainty intervals (`yhat_lower`, `yhat_upper`).
 
 ## How to Run
+Developed and executed in **Google Colab** (click the **Open In Colab** badge above), or run locally:
 ```bash
 pip install -r requirements.txt
 jupyter notebook covid19_trends_and_prophet_forecast.ipynb
